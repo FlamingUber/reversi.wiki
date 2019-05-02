@@ -2,7 +2,6 @@
 
 ## Project Members
 
-Ari Eisips - eisipsa@seattleu.edu
-***
+* Ari Eisips - eisipsa@seattleu.edu
+* Connor Noblat - noblatc@seattleu.edu
 
-Connor Noblat - noblatc@seattleu.edu
