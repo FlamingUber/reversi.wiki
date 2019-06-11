@@ -5,6 +5,9 @@
 * Ari Eisips - eisipsa@seattleu.edu
 * Connor Noblat - noblatc@seattleu.edu
 
+## Demo
+[![Reversi AI Game](http://img.youtube.com/vi/MzEbsSLu0lw/0.jpg)](http://www.youtube.com/watch?v=MzEbsSLu0lw "Reversi AI Game")
+
 ## Description
 
 ### Goals of the project:
